@@ -1,0 +1,15 @@
+{
+  "name": "svg-sprite-merge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "sprite": "./src/cli.ts"
+  },
+  "author": "Owen Ellis",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/"
+  }
+}
