@@ -6,6 +6,6 @@ Merge a folder of SVG icons into one `<symbol>` sprite and print an index of wha
 node --experimental-strip-types src/cli.ts icons/ --out sprite.svg
 ```
 
-Each icon id comes from its `id` attribute, falling back to the file name.
+Each icon id comes from its `id` attribute, falling back to the file name. Duplicate ids are dropped unless you pass `--no-dedupe`.
 
-Tests: `node --test --experimental-strip-types tests/`
+Run the tests with `node --test --experimental-strip-types tests/`.
